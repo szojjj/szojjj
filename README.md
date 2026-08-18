@@ -1,2 +1,2 @@
-my leetcode: https://leetcode.com/u/x1ako/
-my codeforce: https://codeforces.com/profile/xiako
+[LeetCode](https://leetcode.com/u/x1ako/)
+[Codeforces](https://codeforces.com/profile/xiako)
